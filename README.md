@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Surya Prakash Soni 👋
 
-<!--
-**surya23bcon2190-bit/surya23bcon2190-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Engineer | AI & ML Student
 
-Here are some ideas to get you started:
+I'm a final-year B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning at JECRC University, Jaipur.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- Currently strengthening my programming and problem-solving skills.
+- Interested in software development, artificial intelligence and computer vision.
+- Building practical projects to solve real-world problems.
+- Open to internships and entry-level software engineering opportunities.
+
+## 💻 Technical Skills
+
+- **Languages:** Python, C++, SQL
+- **Libraries:** NumPy, Pandas, OpenCV, Matplotlib
+- **Core Concepts:** DSA, OOP, DBMS, Machine Learning
+- **Tools:** Git, GitHub, VS Code
+
+## 📂 Projects
+
+- **Traffic Optimizer 360:** Adaptive traffic signal management using computer vision.
+- **FaceSense AI:** Facial emotion detection using artificial intelligence.
+
+## 🌱 Currently Learning
+
+- Data Structures and Algorithms
+- Advanced Python
+- Software Development
+- Database Management
+
+## 🎯 My Goal
+
+To become an independent, skilled software engineer capable of building reliable and meaningful technology.
+
+## 📫 Connect With Me
+
+- GitHub: [Surya Prakash Soni](https://github.com/surya23bcon2190-bit)
+
+---
+
+*Learning consistently. Building practically. Improving every day.*
